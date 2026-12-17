@@ -154,20 +154,21 @@ img
 {
   content: "";
   margin-inline: calc(var(--space-gutter) * -1);
-  background: no-repeat 0 0 / 100% 100%;
+  background: repeat center top / auto;
+  mask-image: linear-gradient(transparent, #000 2rem, #000 calc(100% - 2rem), transparent);
 }
 
 .hero::before
 {
   grid-row: 1;
-  background-image: url("images/sparkles-top-phone.svg");
+  background-image: url("images/sparkles-top.svg");
 }
 
 .hero::after
 {
   grid-row: 4;
   margin-bottom: calc(var(--space-hero-bottom) * -1);
-  background-image: url("images/sparkles-bottom-phone.svg");
+  background-image: url("images/sparkles-bottom.svg");
 }
 
 .hero__avatar
@@ -188,27 +189,6 @@ img
   flex-direction: column;
   gap: 1rem;
   min-width: 0;
-}
-
-.hero__copy::before,
-.hero__copy::after
-{
-  content: "";
-  position: absolute;
-  inset-block: 0;
-  background: url("images/sparkles-side.svg") no-repeat 0 0 / 100% 100%;
-}
-
-.hero__copy::before
-{
-  right: 100%;
-  width: var(--space-gutter);
-}
-
-.hero__copy::after
-{
-  left: 100%;
-  width: var(--size-side-zone);
 }
 
 .hero__headline
@@ -250,13 +230,11 @@ img
   .hero::before
   {
     grid-row: 1;
-    background-image: url("images/sparkles-top-desktop.svg");
   }
 
   .hero::after
   {
     grid-row: 3;
-    background-image: url("images/sparkles-bottom-desktop.svg");
   }
 
   .hero__avatar
@@ -275,6 +253,27 @@ img
     grid-row: 2;
     grid-column: 1;
     gap: 1.25rem;
+  }
+
+  .hero__copy::before,
+  .hero__copy::after
+  {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    background: url("images/sparkles-side.svg") space center / auto;
+  }
+
+  .hero__copy::before
+  {
+    right: 100%;
+    width: var(--space-gutter);
+  }
+
+  .hero__copy::after
+  {
+    left: 100%;
+    width: var(--size-side-zone);
   }
 
   .hero__headline
