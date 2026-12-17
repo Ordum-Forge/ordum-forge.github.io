@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" preserveAspectRatio="xMidYMax slice">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B6BB5"/><stop offset="0.5" stop-color="#1385D1"/><stop offset="0.8" stop-color="#7CCBF3"/><stop offset="1" stop-color="#CDEBFB"/></linearGradient></defs>
+<rect width="390" height="844" fill="url(#sky)"/>
+<path fill="#8FD4F6" fill-opacity="0.45" transform="translate(-6 401) scale(1.095 1.101) translate(-90 -385)" d="M90.2,523.2L101.2,426.6L94.3,426.6L97.1,385.2L113.7,385.2L112.3,401.8L130.2,401.8L128.8,385.2L145.4,385.2L148.2,426.6L141.3,426.6L152.3,523.2Z"/>
+<path fill="#8FD4F6" fill-opacity="0.45" transform="translate(62 463) scale(1 1) translate(-142 -445)" d="M142.7,535.7L149.9,472.7L145.4,472.7L147.2,445.7L158.0,445.7L157.1,456.5L168.8,456.5L167.9,445.7L178.7,445.7L180.5,472.7L176.0,472.7L183.2,535.7Z"/>
+<path fill="#8FD4F6" fill-opacity="0.45" transform="translate(300 434) scale(1.102 1.101) translate(-1517 -421)" d="M1517.0,529.4L1525.6,453.8L1520.2,453.8L1522.4,421.4L1535.4,421.4L1534.3,434.4L1548.3,434.4L1547.2,421.4L1560.2,421.4L1562.4,453.8L1557.0,453.8L1565.6,529.4Z"/>
+<path fill="#5BC0F2" fill-opacity="0.45" d="M0,844L0,514C46.8,486 93.6,508.4 148.2,525.2S241.8,539.2 288.6,519.6S358.8,486 390,522.4L390,844Z"/>
+<path fill="#CDEBFB" d="M0,844L0,594C46.8,616 93.6,598.4 148.2,585.2S241.8,574.2 288.6,589.6S358.8,616 390,587.4L390,844Z"/>
+<path fill="#FFFFFF" d="M0,844L0,764C46.8,750 93.6,761.2 148.2,769.6S241.8,776.6 288.6,766.8S358.8,750 390,768.2L390,844Z"/>
+</svg>
