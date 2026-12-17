@@ -2,7 +2,7 @@
   "private": true,
   "scripts": {
     "format": "prettier --write \"**/*.html\"",
-    "check": "prettier --check \"**/*.html\" && html-validate \"*.html\" && stylelint \"*.css\""
+    "check": "prettier --check \"**/*.html\" && html-validate \"*.html\" \"support/*.html\" && stylelint \"*.css\""
   },
   "devDependencies": {
     "html-validate": "^11.29.0",
