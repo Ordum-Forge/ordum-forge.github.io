@@ -1,0 +1,8 @@
+{
+  "extends": ["html-validate:recommended", "html-validate:prettier"],
+  "rules": {
+    "no-inline-style": ["error", { "allowedProperties": [] }],
+    "no-style-tag": "error",
+    "no-deprecated-attr": "error"
+  }
+}
