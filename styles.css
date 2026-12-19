@@ -133,51 +133,6 @@ img
   background: var(--gradient-band) top / 100% var(--size-band) no-repeat;
 }
 
-/* The state classes are set on the root element by reveal.js. */
-.is-loading .page
-{
-  opacity: 0;
-}
-
-.is-revealing .page,
-.is-revealing .nav,
-.is-revealing .hero,
-.is-revealing .support,
-.is-revealing .social,
-.is-revealing .footer
-{
-  animation: fade-in var(--duration-reveal) ease-out backwards;
-}
-
-.is-revealing .nav
-{
-  animation-delay: 200ms;
-}
-
-.is-revealing .hero,
-.is-revealing .support
-{
-  animation-delay: 300ms;
-}
-
-.is-revealing .social
-{
-  animation-delay: 400ms;
-}
-
-.is-revealing .footer
-{
-  animation-delay: 500ms;
-}
-
-@keyframes fade-in
-{
-  from
-  {
-    opacity: 0;
-  }
-}
-
 /* Components */
 .nav
 {
@@ -853,6 +808,51 @@ img
   .footer
   {
     padding-bottom: 1.5rem;
+  }
+}
+
+/* The state classes are set on the root element by reveal.js. */
+.is-loading .page
+{
+  opacity: 0;
+}
+
+.is-revealing .page,
+.is-revealing .nav,
+.is-revealing .hero,
+.is-revealing .support,
+.is-revealing .social,
+.is-revealing .footer
+{
+  animation: fade-in var(--duration-reveal) ease-out backwards;
+}
+
+.is-revealing .nav
+{
+  animation-delay: 200ms;
+}
+
+.is-revealing .hero,
+.is-revealing .support
+{
+  animation-delay: 300ms;
+}
+
+.is-revealing .social
+{
+  animation-delay: 400ms;
+}
+
+.is-revealing .footer
+{
+  animation-delay: 500ms;
+}
+
+@keyframes fade-in
+{
+  from
+  {
+    opacity: 0;
   }
 }
 
