@@ -11,6 +11,7 @@
 :root
 {
   --color-azure: #1385d1;
+  --color-band-top: #0b6bb5;
   --color-sky-top: #07579b;
   --color-sky-bottom: #2aaeef;
   --color-white: #fff;
@@ -28,7 +29,7 @@
   --color-linkedin: #0a66c2;
   --color-itchio: #fa5c5c;
   --color-github: #181717;
-  --gradient-band: linear-gradient(#0b6bb5, var(--color-azure) 50%, #7ccbf3 80%, #cdebfb);
+  --gradient-band: linear-gradient(var(--color-band-top), var(--color-azure) 50%, #7ccbf3 80%, #cdebfb);
   --font-body: montserrat, system-ui, sans-serif;
   --space-gutter: 1.5rem;
   --size-band: 12.5rem;
@@ -39,6 +40,7 @@
   --size-icon-quiet: 1.125rem;
   --lift: -0.1875rem;
   --duration-hover: 180ms;
+  --duration-reveal: 500ms;
   --shadow-avatar: drop-shadow(0 0.75rem 2rem rgb(var(--color-shadow) / 22%));
   --shadow-circle: 0 0.1875rem 0.5rem rgb(var(--color-shadow) / 14%);
   --shadow-circle-raised: 0 0.5rem 1.125rem rgb(var(--color-shadow) / 32%);
@@ -63,11 +65,15 @@
   box-sizing: border-box;
 }
 
+html
+{
+  background: var(--color-white);
+}
+
 body
 {
   margin: 0;
   color: var(--color-ink);
-  background: var(--color-white);
   font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.22;
@@ -113,6 +119,32 @@ img
 .page--plain
 {
   background-image: none;
+}
+
+/* The state classes are set on the root element by reveal.js. */
+.is-loading,
+.is-revealing
+{
+  background: var(--color-band-top);
+}
+
+.is-loading .page
+{
+  opacity: 0;
+}
+
+.is-revealing .page
+{
+  mask: linear-gradient(#000 40%, transparent 60%) 0 0 / 100% 250% no-repeat;
+  animation: page-reveal var(--duration-reveal) ease-out;
+}
+
+@keyframes page-reveal
+{
+  from
+  {
+    mask-position: 0 100%;
+  }
 }
 
 /* Components */
